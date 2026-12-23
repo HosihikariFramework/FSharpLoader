@@ -140,15 +140,16 @@ pwsh ./pack.ps1 -Version 1.0.0 -OutputRoot artifacts
 
 It assembles the loader DLL, its private dependencies and `hosihikari.json` into
 `plugins/hosihikari-fsharp/`; the packer generates the LeviLamina `manifest.json` envelope from it
-(FX-0058), and the shared layer is not copied. Pushing a `v*` tag attaches the zip
+(FX-0058), and the shared layer is not copied. Pushing a `v*` tag attaches the tar+gzip `.sei`
 to the GitHub release (FX-0044).
 
 The script invokes the core packager (`PluginManager/tools/Pack`), which owns the
 shared-layer list. Check out the core repository alongside this one, or set
 `HOSIHIKARI_PLUGINMANAGER`.
 
-After release: download `hosihikari-fsharp-<version>.zip` from the Releases page and extract it at
-the server root; install the Shim variant for the carrier first.
+After release: download `hosihikari-fsharp-<version>.sei` from the Releases page and extract it
+(`tar -xzf <archive>.sei -C <server root>`) at the server root; install the Shim variant for the
+carrier first.
 
 ## Licence
 
