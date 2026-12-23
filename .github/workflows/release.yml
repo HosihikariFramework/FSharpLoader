@@ -70,7 +70,7 @@ jobs:
         run: |
           set -euo pipefail
           archive="artifacts/hosihikari-fsharp-$VERSION.sei"
-          tar -tzf "$archive" | grep -q 'plugins/hosihikari-fsharp/'
+          tar -tzf "$archive" | grep -F 'plugins/hosihikari-fsharp/' >/dev/null
           test "$(tar -xOzf "$archive" sei.json | jq -r .name)" = hosihikari-fsharp
           test "$(tar -xOzf "$archive" sei.json | jq -r .version)" = "$VERSION"
           test "$(tar -xOzf "$archive" sei.json | jq -r .schemaVersion)" = 3
