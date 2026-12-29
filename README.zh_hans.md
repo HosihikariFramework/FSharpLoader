@@ -13,8 +13,8 @@
 
 ## 模板
 
-从 [FSharpPluginTemplate](https://github.com/HosihikariFramework/FSharpPluginTemplate) 开始：复制到
-`plugins/`，改名后重启。
+从 [FSharpPluginTemplate](https://github.com/HosihikariFramework/FSharpPluginTemplate) 开始：改名，
+用 `pack.ps1`（或 `pack.sh`）打包，把 `dist/<名字>/` 复制到 `plugins/` 后重启。
 
 ## 插件包长什么样
 

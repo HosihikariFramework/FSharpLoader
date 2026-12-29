@@ -16,8 +16,8 @@ in-process; other languages go through the generic out-of-process loader
 
 ## Templates
 
-Start from [FSharpPluginTemplate](https://github.com/HosihikariFramework/FSharpPluginTemplate): copy
-it into `plugins/`, rename the plugin, and restart.
+Start from [FSharpPluginTemplate](https://github.com/HosihikariFramework/FSharpPluginTemplate): rename
+the plugin, pack it with `pack.ps1` (or `pack.sh`), copy `dist/<name>/` into `plugins/`, and restart.
 
 ## What a plugin package looks like
 
